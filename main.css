@@ -1,0 +1,92 @@
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2d003f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container Principal */
+.container {
+    background: #f5dcff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgb(228, 121, 255);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #fc75df;
+    margin-bottom: 2.0 rem;
+    text-align: center;
+}
+h2 {
+    color: #d7a8e2;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Estilização dos Inputs */
+.input-group {
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #d5aaf8;
+}
+
+input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #420147;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    border-color: #00b318;
+    outline: none;
+    box-shadow: 0 0 8px rgba(118, 252, 129, 0.2);
+}
+
+/* Botão Entrar */
+#btnEntrar {
+    width: 100%;
+    padding: 12px;
+    background-color: #6dff80;
+    color: #623275;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#btnEntrar:hover {
+    background-color: #00b318;
+}
+
+/* Link de esqueci a senha */
+.footer-links {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #ff0606;
+    text-decoration: none;
+}
+
+.footer-links:hover {
+    text-decoration: underline;
+}
